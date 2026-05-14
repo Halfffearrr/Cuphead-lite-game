@@ -7,7 +7,7 @@ In Cuphead Lite, you still jump, shoot, dodge, parry, and rage-quit like the rea
 ## 使用工具
 
 - Unity 引擎  
-- 编程语言：C#  
+- 编程语言：C++
 - 图像资源：https://www.spriters-resource.com/pc_computer/cupheaddontdealwiththedevil/
 - 音效资源：https://drive.google.com/drive/folders/0B6WoEC7gbB6sU21Fd0lucDVuWTg?resourcekey=0-B-_vlHZgTaGlMI2ptNnpvQ
 ---
