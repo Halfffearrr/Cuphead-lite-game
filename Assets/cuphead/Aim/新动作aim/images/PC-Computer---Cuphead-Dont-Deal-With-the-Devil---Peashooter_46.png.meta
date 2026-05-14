@@ -1,0 +1,416 @@
+fileFormatVersion: 2
+guid: a37a77546599240d7a80d8b83c5bf497
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7099591141121791268
+    second: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_0
+  - first:
+      213: -5678191639575525579
+    second: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_1
+  - first:
+      213: 4537087939510182029
+    second: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_2
+  - first:
+      213: 5196185134202375469
+    second: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_3
+  - first:
+      213: 4207963805003419534
+    second: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_4
+  - first:
+      213: -1981096255460833190
+    second: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_5
+  - first:
+      213: -6387499750165797966
+    second: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_6
+  - first:
+      213: 5315637032346268336
+    second: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_7
+  - first:
+      213: 2249721346317447084
+    second: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_8
+  - first:
+      213: 5647724917417781509
+    second: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_9
+  - first:
+      213: 1254959758634544905
+    second: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_0
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 159
+        width: 46
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdaeceee87f297d90800000000000000
+      internalID: -7099591141121791268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_1
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 206
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5370284c9c20331b0800000000000000
+      internalID: -5678191639575525579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_2
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 153
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80a6354179f6fe30800000000000000
+      internalID: 4537087939510182029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 93
+        width: 52
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d4c4759de8c1840800000000000000
+      internalID: 5196185134202375469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_4
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 90
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f0ee039c0b56a30800000000000000
+      internalID: 4207963805003419534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_5
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 106
+        width: 62
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a588663b37bb184e0800000000000000
+      internalID: -1981096255460833190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_6
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 36
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3a874d1da0b57a0800000000000000
+      internalID: -6387499750165797966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_7
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 0
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b239eba7bfe4c940800000000000000
+      internalID: 5315637032346268336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_8
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 0
+        width: 39
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf6dda15ad983f10800000000000000
+      internalID: 2249721346317447084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_9
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 0
+        width: 40
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5092fc3b3efb06e40800000000000000
+      internalID: 5647724917417781509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_10
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 32
+        width: 48
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f62dc50438a6110800000000000000
+      internalID: 1254959758634544905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_0: -7099591141121791268
+      PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_1: -5678191639575525579
+      PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_10: 1254959758634544905
+      PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_2: 4537087939510182029
+      PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_3: 5196185134202375469
+      PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_4: 4207963805003419534
+      PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_5: -1981096255460833190
+      PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_6: -6387499750165797966
+      PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_7: 5315637032346268336
+      PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_8: 2249721346317447084
+      PC-Computer---Cuphead-Dont-Deal-With-the-Devil---Peashooter_46_9: 5647724917417781509
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

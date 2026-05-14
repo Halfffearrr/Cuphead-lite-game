@@ -1,0 +1,728 @@
+fileFormatVersion: 2
+guid: f05a333fc9c7043df95550844b949235
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5884292055640119479
+    second: slime_bg_stream_0007_0
+  - first:
+      213: -5740205183549728661
+    second: slime_bg_stream_0007_1
+  - first:
+      213: -8455796669689691190
+    second: slime_bg_stream_0007_2
+  - first:
+      213: -240715514656440475
+    second: slime_bg_stream_0007_3
+  - first:
+      213: -3436430606803198404
+    second: slime_bg_stream_0007_4
+  - first:
+      213: 2455037933987385560
+    second: slime_bg_stream_0007_5
+  - first:
+      213: -7278278413933071283
+    second: slime_bg_stream_0007_6
+  - first:
+      213: 6981834931269903579
+    second: slime_bg_stream_0007_7
+  - first:
+      213: -2600539829272559665
+    second: slime_bg_stream_0007_8
+  - first:
+      213: -7357378996659803705
+    second: slime_bg_stream_0007_9
+  - first:
+      213: 6550242640383716542
+    second: slime_bg_stream_0007_10
+  - first:
+      213: 179560154271421844
+    second: slime_bg_stream_0007_11
+  - first:
+      213: 1208690316568565698
+    second: slime_bg_stream_0007_12
+  - first:
+      213: -4699009610055041718
+    second: slime_bg_stream_0007_13
+  - first:
+      213: 3986805517348989874
+    second: slime_bg_stream_0007_14
+  - first:
+      213: 1026868754916374865
+    second: slime_bg_stream_0007_15
+  - first:
+      213: 4566900834464732902
+    second: slime_bg_stream_0007_16
+  - first:
+      213: 4176547971367588731
+    second: slime_bg_stream_0007_17
+  - first:
+      213: -1486533663425483423
+    second: slime_bg_stream_0007_18
+  - first:
+      213: 1721808273890972082
+    second: slime_bg_stream_0007_19
+  - first:
+      213: 1692082407360273887
+    second: slime_bg_stream_0007_20
+  - first:
+      213: 2541622817053647447
+    second: slime_bg_stream_0007_21
+  - first:
+      213: 9039975046314238369
+    second: slime_bg_stream_0007_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_0
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 98
+        width: 58
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 947eaec3d8bc65ea0800000000000000
+      internalID: -5884292055640119479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_1
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 130
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6899a86cc1b650b0800000000000000
+      internalID: -5740205183549728661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_2
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 89
+        width: 26
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3073acab9f6aa80800000000000000
+      internalID: -8455796669689691190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_3
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 67
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f3af8c38ec8acf0800000000000000
+      internalID: -240715514656440475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_4
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 75
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e1732f1985f40d0800000000000000
+      internalID: -3436430606803198404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_5
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 50
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d05d6d5efb021220800000000000000
+      internalID: 2455037933987385560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_6
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 45
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d443021385c5efa90800000000000000
+      internalID: -7278278413933071283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_7
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 67
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd4a1cee0e574e060800000000000000
+      internalID: 6981834931269903579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_8
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 58
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf34f3bdc609ebd0800000000000000
+      internalID: -2600539829272559665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 53
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c92c2a98c655e990800000000000000
+      internalID: -7357378996659803705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_10
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 57
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc20bc0af227ea50800000000000000
+      internalID: 6550242640383716542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 42
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495992b420ded7200800000000000000
+      internalID: 179560154271421844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_12
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 42
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c71682607126c010800000000000000
+      internalID: 1208690316568565698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_13
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 27
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4db584f7a3c9ceb0800000000000000
+      internalID: -4699009610055041718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_14
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 38
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb672abe7af35730800000000000000
+      internalID: 3986805517348989874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_15
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 29
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159fcb721bb204e00800000000000000
+      internalID: 1026868754916374865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_16
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 26
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e694bacc14e06f30800000000000000
+      internalID: 4566900834464732902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_17
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 12
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b735ebc604416f930800000000000000
+      internalID: 4176547971367588731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_18
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 13
+        width: 32
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d2dd45285ce5be0800000000000000
+      internalID: -1486533663425483423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_19
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 6
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b19998a08715e710800000000000000
+      internalID: 1721808273890972082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_20
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 3
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd95650cfb7b7710800000000000000
+      internalID: 1692082407360273887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_21
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 5
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752a28b6c78a54320800000000000000
+      internalID: 2541622817053647447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slime_bg_stream_0007_22
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 1
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1a4f5a861747d70800000000000000
+      internalID: 9039975046314238369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      slime_bg_stream_0007_0: -5884292055640119479
+      slime_bg_stream_0007_1: -5740205183549728661
+      slime_bg_stream_0007_10: 6550242640383716542
+      slime_bg_stream_0007_11: 179560154271421844
+      slime_bg_stream_0007_12: 1208690316568565698
+      slime_bg_stream_0007_13: -4699009610055041718
+      slime_bg_stream_0007_14: 3986805517348989874
+      slime_bg_stream_0007_15: 1026868754916374865
+      slime_bg_stream_0007_16: 4566900834464732902
+      slime_bg_stream_0007_17: 4176547971367588731
+      slime_bg_stream_0007_18: -1486533663425483423
+      slime_bg_stream_0007_19: 1721808273890972082
+      slime_bg_stream_0007_2: -8455796669689691190
+      slime_bg_stream_0007_20: 1692082407360273887
+      slime_bg_stream_0007_21: 2541622817053647447
+      slime_bg_stream_0007_22: 9039975046314238369
+      slime_bg_stream_0007_3: -240715514656440475
+      slime_bg_stream_0007_4: -3436430606803198404
+      slime_bg_stream_0007_5: 2455037933987385560
+      slime_bg_stream_0007_6: -7278278413933071283
+      slime_bg_stream_0007_7: 6981834931269903579
+      slime_bg_stream_0007_8: -2600539829272559665
+      slime_bg_stream_0007_9: -7357378996659803705
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
